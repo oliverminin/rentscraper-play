@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="128" viewBox="0 0 480 128">
+<defs>
+<path id="glyph" d="M24 36h24v8h-24zM64 36h32v8h-32zM104 36h8v8h-8zM128 36h8v8h-8zM144 36h32v8h-32zM192 36h24v8h-24zM232 36h24v8h-24zM264 36h24v8h-24zM312 36h16v8h-16zM344 36h24v8h-24zM384 36h32v8h-32zM424 36h24v8h-24zM24 44h8v8h-8zM48 44h8v8h-8zM64 44h8v8h-8zM104 44h16v8h-16zM128 44h8v8h-8zM152 44h16v8h-16zM184 44h8v8h-8zM224 44h8v8h-8zM264 44h8v8h-8zM288 44h8v8h-8zM304 44h32v8h-32zM344 44h8v8h-8zM368 44h8v8h-8zM384 44h8v8h-8zM424 44h8v8h-8zM448 44h8v8h-8zM24 52h8v8h-8zM48 52h8v8h-8zM64 52h8v8h-8zM104 52h8v8h-8zM120 52h16v8h-16zM152 52h16v8h-16zM184 52h8v8h-8zM224 52h8v8h-8zM264 52h8v8h-8zM288 52h8v8h-8zM304 52h32v8h-32zM344 52h8v8h-8zM368 52h8v8h-8zM384 52h8v8h-8zM424 52h8v8h-8zM448 52h8v8h-8zM24 60h24v8h-24zM64 60h24v8h-24zM104 60h8v8h-8zM128 60h8v8h-8zM152 60h16v8h-16zM192 60h16v8h-16zM224 60h8v8h-8zM264 60h24v8h-24zM304 60h32v8h-32zM344 60h24v8h-24zM384 60h24v8h-24zM424 60h24v8h-24zM24 68h8v8h-8zM40 68h8v8h-8zM64 68h8v8h-8zM104 68h8v8h-8zM128 68h8v8h-8zM152 68h16v8h-16zM208 68h8v8h-8zM224 68h8v8h-8zM264 68h8v8h-8zM280 68h8v8h-8zM304 68h32v8h-32zM344 68h8v8h-8zM384 68h8v8h-8zM424 68h8v8h-8zM440 68h8v8h-8zM24 76h8v8h-8zM48 76h8v8h-8zM64 76h8v8h-8zM104 76h8v8h-8zM128 76h8v8h-8zM152 76h16v8h-16zM208 76h8v8h-8zM224 76h8v8h-8zM264 76h8v8h-8zM288 76h8v8h-8zM304 76h32v8h-32zM344 76h8v8h-8zM384 76h8v8h-8zM424 76h8v8h-8zM448 76h8v8h-8zM24 84h8v8h-8zM48 84h8v8h-8zM64 84h32v8h-32zM104 84h8v8h-8zM128 84h8v8h-8zM152 84h16v8h-16zM184 84h24v8h-24zM232 84h24v8h-24zM264 84h8v8h-8zM288 84h8v8h-8zM304 84h32v8h-32zM344 84h8v8h-8zM384 84h32v8h-32zM424 84h8v8h-8zM448 84h8v8h-8z"/>
+</defs>
+<g transform="translate(0 -4)">
+<use href="#glyph" x="6" y="7" fill="#6c7186"/>
+<use href="#glyph" x="-3" y="0" fill="#22263a"/>
+<use href="#glyph" x="3" y="0" fill="#22263a"/>
+<use href="#glyph" x="0" y="-3" fill="#22263a"/>
+<use href="#glyph" x="0" y="3" fill="#22263a"/>
+<use href="#glyph" x="-3" y="-3" fill="#22263a"/>
+<use href="#glyph" x="3" y="-3" fill="#22263a"/>
+<use href="#glyph" x="-3" y="3" fill="#22263a"/>
+<use href="#glyph" x="3" y="3" fill="#22263a"/>
+<use href="#glyph" fill="#fbf7ef"/>
+<path fill="#f2c14e" d="M312 52h8v6h-8zM320 52h8v6h-8zM312 68h8v6h-8zM324 68h4v6h-4zM312 76h16v4h-16z"/>
+<path fill="#22263a" d="M319 52h2v28h-2z"/>
+<rect x="24" y="106" width="432" height="5" fill="#22263a"/>
+<rect x="24" y="104" width="432" height="5" fill="#f2c14e"/>
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+<g shape-rendering="crispEdges">
+  <!-- Back arm -->
+  <rect x="14" y="11" width="4" height="7" fill="#22263a"/>
+  <rect x="15" y="12" width="2" height="3" fill="#8a5aa8"/>
+  <rect x="15" y="15" width="2" height="2" fill="#d99e6c"/>
+  <!-- Legs and shoes -->
+  <rect x="12" y="16" width="4" height="6" fill="#22263a"/>
+  <rect x="13" y="17" width="2" height="5" fill="#4f6f8f"/>
+  <rect x="12" y="21" width="5" height="3" fill="#22263a"/>
+  <rect x="13" y="22" width="3" height="1" fill="#4a4f6a"/>
+  <rect x="8" y="16" width="4" height="6" fill="#22263a"/>
+  <rect x="9" y="17" width="2" height="5" fill="#4f6f8f"/>
+  <rect x="8" y="21" width="5" height="3" fill="#22263a"/>
+  <rect x="9" y="22" width="3" height="1" fill="#4a4f6a"/>
+  <!-- Neck and torso -->
+  <rect x="10" y="9" width="4" height="2" fill="#22263a"/>
+  <rect x="11" y="9" width="2" height="2" fill="#d99e6c"/>
+  <path d="M9 10 H15 V11 H16 V17 H8 V11 H9 Z" fill="#22263a"/>
+  <rect x="9" y="11" width="6" height="5" fill="#8a5aa8"/>
+  <rect x="11" y="11" width="2" height="2" fill="#fbf7ef"/>
+  <rect x="9" y="15" width="6" height="1" fill="#4a4f6a"/>
+  <rect x="12" y="15" width="1" height="1" fill="#f2c14e"/>
+  <!-- Head, face and blonde ponytail -->
+  <path d="M5 3 H8 V9 H6 V8 H5 Z" fill="#22263a"/>
+  <path d="M6 4 H8 V8 H6 Z" fill="#f2c14e"/>
+  <rect x="7" y="5" width="2" height="3" fill="#22263a"/>
+  <rect x="8" y="6" width="1" height="1" fill="#d99e6c"/>
+  <path d="M9 2 H15 V3 H16 V8 H15 V9 H9 V8 H8 V3 H9 Z" fill="#22263a"/>
+  <path d="M10 3 H14 V4 H15 V8 H9 V4 H10 Z" fill="#d99e6c"/>
+  <path d="M8 1 H15 V2 H16 V4 H13 V3 H10 V5 H8 Z" fill="#22263a"/>
+  <path d="M9 2 H15 V3 H10 V4 H9 Z" fill="#f2c14e"/>
+  <ellipse cx="11.5" cy="5.5" rx="0.5" ry="1" fill="#22263a"/>
+  <ellipse cx="14.5" cy="5.5" rx="0.5" ry="1" fill="#22263a"/>
+  <rect x="12" y="7" width="2" height="1" fill="#4a4f6a"/>
+  <!-- Front arm -->
+  <rect x="7" y="11" width="4" height="7" fill="#22263a"/>
+  <rect x="8" y="12" width="2" height="3" fill="#8a5aa8"/>
+  <rect x="8" y="15" width="2" height="2" fill="#d99e6c"/>
+</g>
+</svg>
